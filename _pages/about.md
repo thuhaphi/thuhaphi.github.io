@@ -1,12 +1,15 @@
 ---
 permalink: /
-title: About me
+title: Thu Ha Phi - PhD in Computer Engineering and Signal Processing
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
-Hi there, I am Thu Ha 👋
+
+About me
+========
+Hi there 👋
 
 In 2026, I obtained the PhD's degree in Computer Engineering and Signal Processing at Université Paris Nanterre, France, with the thesis entitled "Learning conditional correlation graphs with Riemannian Optimization", supervised by Prof. [Arnaud Breloy](https://abreloy.github.io/), Dr. [Florent Bouchard](https://flbouchard.github.io/), Asso.Prof. [Alexandre Hippert-Ferrer](https://ahippert.github.io/), and funded by Agence nationale de la recherche ([ANR](https://anr.fr/Project-ANR-21-CE23-0038)). In 2021, I obtained the jointly Master's degree in Computer Science, specializing in Data Science and Engineering at Eurecom and Institut Mines-Télécom, France. In 2018, I obtained the Bachelor's degree in Electronics and Telecommunications at University of Engineering and Technology, Vietnam National University, Hanoi, Vietnam (UET-VNU). 
 
