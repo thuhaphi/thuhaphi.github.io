@@ -44,6 +44,6 @@ Grants and Awards
 
 Academic Services
 ======
-* Reviewers of Top-tier conferences: IEEE Statistical Signal Processing (SSP) Workshop, IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP)
+* Conference Reviewer: IEEE Statistical Signal Processing (SSP) Workshop, IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP)
 * IEEE Student Member
   
