@@ -58,7 +58,6 @@ Chúc cho bách họ mọi miền thảnh thơi.
 #### Original Vietnamese version ####
 
 <p align="center">
-
 Hoa rơi là hữu ý<br/>
 Thế nhân chẳng vô tình<br/>
 Tứ kỳ xoay vần miết<br/>
