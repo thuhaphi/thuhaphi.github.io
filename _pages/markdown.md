@@ -32,7 +32,7 @@ Nhân thời xuân mới tháng giêng<br/>
 Chúc cho bách họ mọi miền thảnh thơi.
 </p>
 
-#### Below is translated versions in English and French ####
+#### Translated versions in English and French ####
 
 | **English translation** | **French translation** |
 |---|---|
@@ -74,7 +74,7 @@ Chư thiên một chớp mắt<br/>
 Giấc mộng trần biến tan.<br/>
 </p>
 
-#### Below is translated versions in English and French ####
+#### Translated versions in English and French ####
 
 | **English translation** | **French translation**|
 |---|---|
@@ -114,7 +114,7 @@ Chuông thanh đã điểm, duyên đã trọn<br/>
 Tỉnh giấc mộng dài đã mấy chương.<br/>
 </p>
 
-#### Below is translated versions in English and French ####
+#### Translated versions in English and French ####
 
 | **English translation** | **French translation**|
 |---|---|
