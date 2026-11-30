@@ -12,6 +12,24 @@ redirect_from:
 Please cite me as **Thu Ha Phi**, if you want to use my creations ^^ 
 
 ## Episode 1: Mừng Xuân Bính Ngọ 2026 - Celebrating the Spring of Fire Horse 2026 - Célébration du printemps de l’année du Cheval de Feu ## 
+#### Original Vietnamese version ####
+
+Tân Xuân Bính Ngọ niên kì
+Cửu thiên vận hỏa đương thì lâm quan
+Ai thời dưỡng đức, ai toan lợi mình
+Nhân quả như bóng theo hình
+Một ly không trật, công bình trước nay
+Bách gia trăm họ có hay
+Đức tin là đuốc, dạn dày chí tâm
+Dầu cho trăm bể thăng trầm
+Đuốc kia vẫn sáng, soi hầm u minh
+Đạo sâu vốn chẳng hữu hình
+Chẳng cao ngạo cũng chẳng tình tư riêng.
+
+Nhân thời xuân mới tháng giêng
+Chúc cho bách họ mọi miền thảnh thơi. 
+
+
 
 | **Original Vietnamese version** | **English translation** | **French translation** |
 |---|---|---|
