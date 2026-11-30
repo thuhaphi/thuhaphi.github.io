@@ -55,42 +55,83 @@ Chúc cho bách họ mọi miền thảnh thơi.
 
 ## Episode 2: Nhân sinh - Human Existence - l’existence humaine ## 
 
-| **Original Vietnamese version** | **English translation** | **French translation**|
-|---|---|---|
-| Hoa rơi là hữu ý | Falling flowers carry meaning | Les fleurs qui tombent portent un sens |
-| Thế nhân chẳng vô tình | Yet the human world is never without orchestrating | Et le monde des hommes n’est jamais sans orchestration secrète |
-| Tứ kì xoay vần miết | The four seasons turn unceasingly| Les quatre saisons tournent sans relâche |
-| Vô thường chẳng ngán chi. | Impermanence fears nothing at all. | L’impermanence ne craint absolument rien.|
-|  |  |  |
-| Lục thập niên một đời | Sixty years make but one lifetime | Soixante années font une vie |
-| Ngỡ vạn niên trường cửu | Mistaken for eternity unending | Que l’on croit durer dix mille ans|
-| Hỉ nộ tham ái ố | Joy, anger, greed, love, and hatred | Joie, colère, désir, amour et haine |
-| Phủ trọn kiếp nhân sinh. | Envelop the whole of human existence. | Recouvrent toute l’existence humaine. |
-|  |  |  |
-| Ở một cõi u minh | In a shadowed realm untouched by enlightenment | Dans un royaume obscur privé d’éveil |
-| Tưởng đâu chẳng sinh diệt | One imagines there is neither birth nor decay | On imagine qu’il n’existe ni naissance ni disparition |
-| Chư Thiên một chớp mắt | But to the Heavenly Ones, in a single blink | Mais pour les Êtres célestes, en un seul battement d’instant |
-| Giấc mộng trần biến tan. | The dream of the mortal world dissolves away. | Le rêve du monde terrestre se dissout. |
+#### Original Vietnamese version ####
+
+<p align="center">
+
+Hoa rơi là hữu ý<br/>
+Thế nhân chẳng vô tình<br/>
+Tứ kỳ xoay vần miết<br/>
+Vô thường chẳng ngán chi<br/>
+<br/>
+Lục thập niên một đời<br/>
+Ngỡ vạn niên trường cửu<br/>
+Hỉ nộ tham ái ố<br/>
+Phủ trọn kiếp nhân sinh.<br/>
+<br/>
+Ở một cõi u minh<br/>
+Tưởng đâu chẳng sinh diệt<br/>
+Chư thiên một chớp mắt<br/>
+Giấc mộng trần biến tan.<br/>
+</p>
+
+#### Below is translated versions in English and French ####
+
+| **English translation** | **French translation**|
+|---|---|
+| Falling flowers carry meaning | Les fleurs qui tombent portent un sens |
+| Yet the human world is never without orchestrating | Et le monde des hommes n’est jamais sans orchestration secrète |
+| The four seasons turn unceasingly| Les quatre saisons tournent sans relâche |
+| Impermanence fears nothing at all. | L’impermanence ne craint absolument rien.|
+|  |  |
+| Sixty years make but one lifetime | Soixante années font une vie |
+| Mistaken for eternity unending | Que l’on croit durer dix mille ans|
+| Joy, anger, greed, love, and hatred | Joie, colère, désir, amour et haine |
+| Envelop the whole of human existence. | Recouvrent toute l’existence humaine. |
+|  |  |
+| In a shadowed realm untouched by enlightenment | Dans un royaume obscur privé d’éveil |
+| One imagines there is neither birth nor decay | On imagine qu’il n’existe ni naissance ni disparition |
+| But to the Heavenly Ones, in a single blink | Mais pour les Êtres célestes, en un seul battement d’instant |
+| The dream of the mortal world dissolves away. | Le rêve du monde terrestre se dissout. |
 
 
 ## Episode 3: Tỉnh thức - Awakening - L'Éveil ##
+#### Original Vietnamese version ####
 
-| **Original Vietnamese version** | **English translation** | **French translation**|
-|---|---|---|
-| Tiền trần danh sắc muôn vạn tướng | Worldly wealth and fleeting fame take countless forms| Les richesses, les honneurs et les formes du monde |
-| Đa đoan biến hiện sắc thanh hương | Appearing and dissolving through sights, sounds, scents, and charms| Se déclinent en myriades d’apparences vagabondes |
-| Tưởng cảnh là ta, ta là cảnh | Mistaking the world for self, the self for worldly scene| Prenant le monde pour soi, et soi pour le monde | 
-| Nên đọa luân hồi đã mấy chương. |Thus wandering through samsara, age after age unseen. | On chute dans le samsara, vie après vie sans nombre. |
-| | | |
-| Kiến nhục, kiến vinh, kiến vô thường| Having witnessed disgrace, honor, and impermanence alike | Ayant vu l’humiliation, la gloire et l’impermanence |
-| Lập chí tu hành, đoạn phiền thương| I vow to walk the path and sever sorrow at its spike | Je fais vœu de cultiver la Voie, tranchant toute souffrance |
-| Danh tình lợi lạc, ta buông xuống| Fame, love, gain and pleasure, I lay them down | Renommée, amour, profit et réjouissance, je m'en détache| 
-| Chỉ mang thanh tịnh, lội ngược đường. | Bearing only purity, I tread against the worldly tide.| Portant la pureté, je remonte le courant du monde.|
-| | | |
-| Bồ đề tâm tỏa khắp mười phương | The Bodhi heart now radiates throughout the ten directions wide | L’esprit d’Éveil rayonne aux dix directions infinies |
-| Niết bàn đâu chỉ ở Tây phương| Nirvana is not found in the West alone to abide | Le Nirvana ne réside pas seulement en l’Occident béni | 
-| Chuông thanh đã điểm, duyên đã trọn| The bell of clarity has sounded, karmic ties are through | La cloche limpide a sonné, les causes sont accomplies |
-| Tỉnh giấc mộng dài đã mấy chương.| Awakening from a long dream that spanned so many lives anew. | Du long rêve des existences, l’âme enfin s’est éveillée. |
+<p align="center">
+Tiền trần danh sắc muôn vạn tướng<br/> 
+Đa đoan biến hiện sắc thanh hương<br/>
+Tưởng cảnh là ta, ta là cảnh <br/>
+Nên đọa luân hồi đã mấy chương.<br/>
+<br/>
+Kiến nhục, kiến vinh, kiến vô thường<br/>
+Lập chí tu hành, đoạn phiền thương<br/>
+Danh tình lợi lạc, ta buông xuống<br/>
+Chỉ mang thanh tịnh, lội ngược đường.<br/>
+<br/>
+Bồ đề tâm tỏa khắp mười phương<br/> 
+Niết bàn đâu chỉ ở Tây phương<br/>
+Chuông thanh đã điểm, duyên đã trọn<br/>
+Tỉnh giấc mộng dài đã mấy chương.<br/>
+</p>
+
+#### Below is translated versions in English and French ####
+| **English translation** | **French translation**|
+|---|---|
+| Worldly wealth and fleeting fame take countless forms| Les richesses, les honneurs et les formes du monde |
+| Appearing and dissolving through sights, sounds, scents, and charms| Se déclinent en myriades d’apparences vagabondes |
+| Mistaking the world for self, the self for worldly scene| Prenant le monde pour soi, et soi pour le monde | 
+|Thus wandering through samsara, age after age unseen. | On chute dans le samsara, vie après vie sans nombre. |
+| | |
+| Having witnessed disgrace, honor, and impermanence alike | Ayant vu l’humiliation, la gloire et l’impermanence |
+| I vow to walk the path and sever sorrow at its spike | Je fais vœu de cultiver la Voie, tranchant toute souffrance |
+| Fame, love, gain and pleasure, I lay them down | Renommée, amour, profit et réjouissance, je m'en détache| 
+| Bearing only purity, I tread against the worldly tide.| Portant la pureté, je remonte le courant du monde.|
+| | |
+| The Bodhi heart now radiates throughout the ten directions wide | L’esprit d’Éveil rayonne aux dix directions infinies |
+| Nirvana is not found in the West alone to abide | Le Nirvana ne réside pas seulement en l’Occident béni | 
+| The bell of clarity has sounded, karmic ties are through | La cloche limpide a sonné, les causes sont accomplies |
+| Awakening from a long dream that spanned so many lives anew. | Du long rêve des existences, l’âme enfin s’est éveillée. |
 
 
 
