@@ -17,8 +17,9 @@ Education
   
 Skills
 ======
-* Statistics & Optimization 
-* Machine Learning 
+* Statistics
+* Optimization 
+* Machine Learning
 * Data Processing, Structures and Algorithms
 * Programming & System Design
 
